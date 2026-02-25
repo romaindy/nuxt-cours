@@ -15,6 +15,9 @@ const bike = {
   price: 229,
   stock: 10,
 }
+
+const {data} = await useFetch('/api/hello')
+
 </script>
 <template>
   <h1>Hello world</h1>
@@ -27,4 +30,8 @@ const bike = {
 
   <h2 class="mt-4">Contenu du panier</h2>
   <pre>{{ cartStore.cart }}</pre>
+
+  <h2 class="mt-4">Appel à la route "hello.get.ts"</h2>
+  <pre>{{ data }}</pre>
+
 </template>
